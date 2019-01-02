@@ -1,1 +1,0 @@
-![](https://pumascan.com/img/pumascanhorizontallogo.png)
