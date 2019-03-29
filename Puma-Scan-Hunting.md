@@ -33,7 +33,7 @@ dotnet ~/.nuget/packages/puma.security.rules/2.1.0/tools/parser/Puma.Security.Pa
 
 Use the MSBuild parser in your favorite Continuous Integration tool to parse the puma.log file and store the security results with the build.
 
-## Puma Scan Docker 
+## Docker Scanning
 
 The following commands start a dotnet build container, install the Puma Scan package in a given project (you may have many additional projects to add), build the projects, and parse the puma results into a puma.log file. In Jenkins, the puma.log file can be processed with the MSBuild plugin to report vulnerabilities.
 
