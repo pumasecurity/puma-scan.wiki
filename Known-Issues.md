@@ -4,6 +4,8 @@ The following are known issues when running Puma Scan.
 
 ## NuGet Package NET Standard 2.0 Reference Warning
 
+Running Puma Scan as a NuGet package often causes a number of additional warnings to display in Visual Studio. These messages are usually harmless and do not seem to affect the analysis results.
+
 When running Puma Scan Community as a NuGet package, you may see the below warning message related to the netstandard assembly not being found.
 
 ```
