@@ -14,20 +14,20 @@ dotnet add package Puma.Security.Rules
 
 2) Clean and Build The Project
 
-Build the project using the file logger to write warnings to a file for post processing. The example below writes warnings to a warnings.log file in the current directory.
+  - Build the project using the file logger to write warnings to a file for post processing. The example below writes warnings to a warnings.log file in the current directory.
 
-```
-dotnet clean
-dotnet build "/flp:logfile=./build.log;verbosity=normal" "/flp1:logfile=./errors.log;errorsonly" "/flp2:logfile=./warnings.log;warningsonly" API.csproj 
-```
+  ```
+  dotnet clean
+  dotnet build "/flp:logfile=./build.log;verbosity=normal" "/flp1:logfile=./errors.log;errorsonly" "/flp2:logfile=./warnings.log;warningsonly" API.csproj 
+  ```
 
 3) Parse Puma Warnings
 
-Run the Puma Parser shipped with the NuGet package to filter the results down to only Puma Scan warnings (SEC###):
+  - Run the Puma Parser shipped with the NuGet package to filter the results down to only Puma Scan warnings (SEC###):
 
-```
-dotnet ~/.nuget/packages/puma.security.rules/2.1.0/tools/parser/Puma.Security.Parser.dll -w . -f warnings.log -o puma.log
-```
+  ```
+  dotnet ~/.nuget/packages/puma.security.rules/2.1.0/tools/parser/Puma.Security.Parser.dll -w . -f warnings.log -o puma.log
+  ```
 
 4) Post Processing
 
