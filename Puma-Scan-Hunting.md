@@ -45,7 +45,7 @@ docker run --name app_build -v ./src:/src --rm -i -t -d microsoft/dotnet:2.2-sdk
 docker exec app_build dotnet add ./src/api.csproj package Puma.Security.Rules
 
 # Build the App (including puma scan results)
-docker exec creditunion_build dotnet build "/flp:logfile=./src/results/build.log;verbosity=normal" "/flp1:logfile=./src/results/errors.log;errorsonly" "/flp2:logfile=./src/results/warnings.log;warningsonly" ./src/api.csproj
+docker exec app_build dotnet build "/flp:logfile=./src/results/build.log;verbosity=normal" "/flp1:logfile=./src/results/errors.log;errorsonly" "/flp2:logfile=./src/results/warnings.log;warningsonly" ./src/api.csproj
 
 # Parse Puma Results
 docker exec app_build sh -c "dotnet ~/.nuget/packages/puma.security.rules/2.1.0/tools/parser/Puma.Security.Parser.dll -w ./src/results -f ./src/results/warnings.log -o puma.log"
