@@ -8,9 +8,18 @@ Scanning .NET Core applications can be accomplished via the command line by runn
 
 #### Install the Puma.Security.Rules package into each project that requires analysis:
 
+The following command installs the latest version:
+
 ```
 dotnet add package Puma.Security.Rules
 ```
+
+The following command pins to a specific version:
+
+```
+dotnet add package Puma.Security.Rules -v 2.1.0
+```
+
 
 #### Clean and Build The Project
 
