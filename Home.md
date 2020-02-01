@@ -4,4 +4,6 @@ The Puma Scan Community Edition is a free, open source security scanner for .NET
 
 ### [Puma Scan Hunting](https://github.com/pumasecurity/puma-scan/wiki/Puma-Scan-Hunting)
 
+### [Build Your Own Rules](https://pumasecurity.io/resources/blog/contributing-to-puma-scan-community-edition/)
+
 ### [Known Issues](https://github.com/pumasecurity/puma-scan/wiki/Known-Issues)
