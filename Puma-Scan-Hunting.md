@@ -35,7 +35,15 @@ dotnet build "/flp:logfile=./build.log;verbosity=normal" "/flp1:logfile=./errors
 Run the Puma Parser shipped with the NuGet package to filter the results down to only Puma Scan warnings (SEC###):
 
 ```
-dotnet ~/.nuget/packages/puma.security.rules/2.1.0/tools/parser/Puma.Security.Parser.dll -w . -f warnings.log -o puma.log
+dotnet ~/.nuget/packages/puma.security.rules/2.3.0/tools/parser/Puma.Security.Parser.dll -w . -f warnings.log -o puma.log
+```
+
+#### Threshold Criteria
+
+The Puma Parser ships with an `--errors` switch that accepts a comma delimited list of rule identifiers. If the scan results contain an error rule identifier, the process will return an exit code value of one for stopping a build pipeline.
+
+```
+dotnet ~/.nuget/packages/puma.security.rules/2.3.0/tools/parser/Puma.Security.Parser.dll -w . -f warnings.log -o puma.log --errors SEC0029,SEC0108
 ```
 
 #### Post Processing
