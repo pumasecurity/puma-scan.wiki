@@ -13,17 +13,23 @@ The Puma Scan Community Edition is a free, open source security scanner for .NET
 
 ## Step 2: Enable Full Solution Analysis
 
-Starting with Visual Studio 2015 Update 3, live code analysis in the IDE is disabled by default to improve performance. For the rules to execute against your code, do the following (see image below for details):
+Live code analysis in the IDE is disabled by default to improve performance. For the rules to execute against your code, do the following (see image below for details):
     
 - Open the Tools > Options dialog box
 - Choose Text Editor > C# > Advanced
-- Check the "Enable full solution analysis" option
+- For Visual Studio 2019 16.5 and greater, under Background analysis scope, select the “Entire solution” option and press OK
+
+![](https://pumascan.com/img/fullsolutionanalysis.png)
+
+- For prior versions of Visual Studio, check the "Enable full solution analysis" option
 
 ![](https://pumascan.com/img/communityinstall-2.png)
 
+
+
 ## Step 3: Enable Additional File Analysis
 
-To enable Puma’s non-code file analyzers (e.g. configuration and view markup files), you must manually edit each project file (.csproj and .vbproj) and add a new *"AdditionalFileItemNames"* element to the project’s main "PropertyGroup".  
+To enable Puma’s non-code file analyzers (e.g. configuration and view markup files), you must manually edit each project file (.csproj) and add a new *"AdditionalFileItemNames"* element to the project’s main "PropertyGroup".  
 
 The following XML snippet shows an example project file’s main "PropertyGroup" with the required *"AdditionalFileItemNames"* element adding all content files for analysis.
 
